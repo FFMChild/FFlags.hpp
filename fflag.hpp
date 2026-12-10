@@ -1,16 +1,3 @@
-#pragma once
-/* =============================================================
-/*  dumped by aimbot.h on discord
-/* -------------------------------------------------------------
-/*  Roblox Version   : version-70bb79661b974de9
-/*  Dumped At        : 20:22 08/12/2026
-/*  Time To Dump     : 50.32s
-/*  Total Offsets    : 15286
-/*  Total FFlags     : 15286
-/*  Validated        : 498 ok, 14 unavailable
-/* =============================================================
-*/
-
 #include <cstdint>
 #include <string>
 namespace FFlagOffsets {
